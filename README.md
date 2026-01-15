@@ -1,33 +1,58 @@
-# YEŞİLÇAM Sinema Bilgi Sistemi 🎬
+🎬 YEŞİLÇAM Cinema Information System
 
-Bu proje, İzmir Bakırçay Üniversitesi Bilgisayar Mühendisliği Bölümü "BİL203 – Veritabanı Yönetim Sistemleri" dersi kapsamında geliştirilmiştir. Projenin amacı, Yeşilçam filmleri, oyuncuları ve yönetmenleri hakkında bilgilerin saklandığı bir veritabanı ve buna bağlı çalışan masaüstü uygulaması geliştirmektir.
+This project was developed within the scope of the “BİL203 – Database Management Systems” course at the Department of Computer Engineering, İzmir Bakırçay University.
+The aim of the project is to design and implement a database and a related desktop application that stores and manages information about Yeşilçam movies, actors, and directors.
 
-## 🚀 Kullanılan Teknolojiler
+🚀 Technologies Used
 
-- **C# (.NET Core)** – Windows masaüstü uygulaması için
-- **PostgreSQL** – Veritabanı yönetim sistemi
-- **VS Code** – Kod geliştirme ortamı
-- **Npgsql** – PostgreSQL ile C# bağlantısı için
-- **Windows Forms** – UI geliştirme
-- **SQL** – CRUD işlemleri ve özel sorgular için
+C# (.NET Core) – For Windows desktop application development
 
-## 📌 Uygulama Özellikleri
+PostgreSQL – Database management system
 
-- Film, oyuncu, yönetmen ve tür kayıtlarının oluşturulması, güncellenmesi, silinmesi ve listelenmesi (CRUD işlemleri)
-- Aşağıdaki özel raporların oluşturulması:
-  1. Bir oyuncunun oynadığı filmler
-  2. Bir yönetmenin çektiği filmler ve aldığı ödüller
-  3. Bir yönetmenin birlikte çalıştığı oyuncular ve film sayıları
-  4. Birlikte oynayan oyuncular listesi ve film sayısı
-  5. Belirli bir türdeki en yüksek rating’e sahip 10 film listesi
+Visual Studio Code – Development environment
 
-## 🗃️ Veritabanı
+Npgsql – PostgreSQL connectivity for C#
 
-Veritabanı şeması ve örnek veri kayıtları `database/` klasörü içinde yer almaktadır.  
-`CREATE TABLE`, `INSERT INTO` ve gerekli `JOIN` sorgularını içeren SQL dosyası mevcuttur.
+Windows Forms – User Interface development
 
-## ⚠️ Uyarılar
+SQL – CRUD operations and custom queries
 
-Bu proje bireysel olarak yapılmış olup, herhangi bir şekilde paylaşılması veya çoğaltılması akademik dürüstlük kurallarına aykırıdır.
+📌 Application Features
 
+Create, update, delete, and list movies, actors, directors, and genres (CRUD operations)
 
+Generation of the following custom reports:
+
+Movies played by a specific actor
+
+Movies directed by a specific director and the awards they received
+
+Actors who worked with a specific director and the number of films
+
+List of actors who acted together and the number of shared movies
+
+Top 10 highest-rated movies in a specific genre
+
+🗃️ Database
+
+The database schema and sample data records are located in the database/ directory.
+
+An SQL file containing:
+
+CREATE TABLE statements
+
+INSERT INTO queries
+
+Required JOIN queries
+
+is included in the project.
+
+İstersen bunu:
+
+GitHub README.md formatına
+
+Daha kısa bir özet versiyona
+
+Ya da rapor / sunum diline
+
+çevirebilirim 👍
