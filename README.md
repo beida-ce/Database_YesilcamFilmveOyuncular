@@ -1,58 +1,46 @@
-🎬 YEŞİLÇAM Cinema Information System
+# YEŞİLÇAM Cinema Information System
 
-This project was developed within the scope of the “BİL203 – Database Management Systems” course at the Department of Computer Engineering, İzmir Bakırçay University.
-The aim of the project is to design and implement a database and a related desktop application that stores and manages information about Yeşilçam movies, actors, and directors.
+This project was developed as part of the "BİL203 – Database Management Systems" course in the Department of Computer Engineering at İzmir Bakırçay University.
 
-🚀 Technologies Used
+The goal is to design and implement a database along with a desktop application for storing and managing information on Yeşilçam movies, actors, and directors.
 
-C# (.NET Core) – For Windows desktop application development
+## 🚀 Technologies Used
+- **C# (.NET Core)**: For Windows desktop application development
+- **PostgreSQL**: Database management system
+- **Visual Studio Code**: Development environment
+- **Npgsql**: PostgreSQL connectivity for C#
+- **Windows Forms**: User Interface development
+- **SQL**: CRUD operations and custom queries
 
-PostgreSQL – Database management system
+## 📌 Application Features
+- CRUD operations: Create, update, delete, and list movies, actors, directors, and genres
+- Custom reports generation:
+  - Movies played by a specific actor
+  - Movies directed by a specific director and the awards they received
+  - Actors who worked with a specific director and the number of films
+  - List of actors who acted together and the number of shared movies
+  - Top 10 highest-rated movies in a specific genre
 
-Visual Studio Code – Development environment
+## 🗃️ Database
+The database schema and sample data are located in the `database/` directory. An SQL file is included with:
+- `CREATE TABLE` statements
+- `INSERT INTO` queries
+- Required `JOIN` queries
 
-Npgsql – PostgreSQL connectivity for C#
+## Getting Started
+### Prerequisites
+- .NET Core SDK
+- PostgreSQL server
+- Visual Studio Code or another C# IDE
 
-Windows Forms – User Interface development
+### Installation
+1. Clone the repository: `git clone https://github.com/yourusername/yesilcam-cinema-system.git`
+2. Restore dependencies: `dotnet restore`
+3. Set up the PostgreSQL database using the SQL file in `database/`.
+4. Update the connection string in the application configuration.
 
-SQL – CRUD operations and custom queries
+### Running the Application
+- Build and run the project in Visual Studio Code or via `dotnet run`.
 
-📌 Application Features
-
-Create, update, delete, and list movies, actors, directors, and genres (CRUD operations)
-
-Generation of the following custom reports:
-
-Movies played by a specific actor
-
-Movies directed by a specific director and the awards they received
-
-Actors who worked with a specific director and the number of films
-
-List of actors who acted together and the number of shared movies
-
-Top 10 highest-rated movies in a specific genre
-
-🗃️ Database
-
-The database schema and sample data records are located in the database/ directory.
-
-An SQL file containing:
-
-CREATE TABLE statements
-
-INSERT INTO queries
-
-Required JOIN queries
-
-is included in the project.
-
-İstersen bunu:
-
-GitHub README.md formatına
-
-Daha kısa bir özet versiyona
-
-Ya da rapor / sunum diline
-
-çevirebilirim 👍
+## Acknowledgments
+- Thanks to the course instructors at İzmir Bakırçay University for guidance.
